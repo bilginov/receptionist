@@ -1,6 +1,18 @@
 # Telefon resepsiyonisti çekirdeği
 
-Kendi hesaplarıyla kurulabilen telefon/randevu otomasyonu adayı. **Proje Apache-2.0 lisanslıdır; canlı telefon kabulü yapılmadı ve public yayın yok. Retell ve canlı doğrulama yeni talimata kadar beklemededir.** Yerel demolar ücretsiz, sentetik ve sağlayıcı hesabı gerektirmez. Gerçek telefon, ses/model, hosting ve aktarım ücretleri ayrıca kullanıcıya aittir.
+> **English summary**
+>
+> An open-source, self-hostable core for an AI phone receptionist that answers calls and books appointments, aimed first at small businesses in Türkiye. Each business runs it with its own provider accounts. Nothing is resold or locked in.
+>
+> - **Booking engine:** idempotent inbox/outbox, durable reservations, lookup-based reconciliation when a provider result is unknown, and an optional CRM webhook.
+> - **Integrations:** a [Retell AI](https://www.retellai.com/) conversation flow and webhook gateway, plus a Google Calendar adapter (OAuth, free/busy, event booking).
+> - **Storage:** SQLite by default, PostgreSQL optional.
+> - **Local dashboard:** a Turkish admin dashboard for businesses, hours and keys (`npm run dashboard:demo`).
+> - **Offline demos and tests:** use synthetic data, need no provider accounts and send no network traffic. Node 22: `npm ci --ignore-scripts && npm test && npm run demo:autonomous`.
+>
+> **Status:** early (v0.1). The core and its offline tests are complete, but **live phone calls and live calendar access have not been validated yet**. Docs are currently in Turkish. Issues and PRs in English are welcome. Licensed under Apache-2.0.
+
+Kendi hesaplarıyla kurulabilen telefon/randevu otomasyonu adayı. **Proje Apache-2.0 lisanslıdır; canlı telefon kabulü henüz yapılmadı. Retell ve canlı doğrulama yeni talimata kadar beklemededir.** Yerel demolar ücretsiz, sentetik ve sağlayıcı hesabı gerektirmez. Gerçek telefon, ses/model, hosting ve aktarım ücretleri ayrıca kullanıcıya aittir.
 
 Bu inceleme dalında [yerel Türkçe dashboard](docs/dashboard.md) eklendi: `npm run dashboard:demo`. Canlı bağlantı ve deployment yapmaz; işletme/anahtar kayıtları etkinleştirme bekleyen taslaklardır.
 
